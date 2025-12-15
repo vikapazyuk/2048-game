@@ -2,7 +2,7 @@
 **2048 Game** is a classic sliding block puzzle game implemented in JavaScript. The goal is to combine tiles with the same numbers to reach the 2048 tile while keeping track of your score.
 
 ## Live Preview
-[Play 2048 Game](https://vikapazyuk.github.io/2048_game/)
+[Play 2048 Game](https://vikapazyuk.github.io/2048-game/)
 
 ## Design Reference
 The game layout and styles are inspired by the original 2048 game: [2048 Game Reference](https://play2048.co/)
